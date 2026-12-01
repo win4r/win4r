@@ -253,7 +253,7 @@ Hands-on AI tests, agent workflows and tutorials — with the projects and imple
   <sub>Find me on <a href="https://www.youtube.com/@AIsuperdomain">YouTube</a>, <a href="https://space.bilibili.com/3493277319825652">Bilibili</a>, <a href="https://x.com/AISuperDomain">X</a> or <a href="https://www.aivi.fyi/">the blog</a> · Away from the keyboard: archery.</sub>
 </p>
 
-<!-- GitHub stars refreshed {data['github_verified_on']}. YouTube {youtube} is a manually verified lower bound as of {data['youtube']['verified_on']}; it is not a live subscriber counter. Bilibili {data['bilibili']['followers']:,} (displayed as {bilibili}) was provided by the owner on {data['bilibili']['provided_on']}; it is not a live follower counter. Stars sum only the {len(data['projects'])} featured repositories, including the attributed ClawTeam adaptation. -->
+<!-- GitHub stars refreshed {data['github_verified_on']}. YouTube {youtube} is an owner-provided milestone as of {data['youtube']['verified_on']}; it is not a live subscriber counter. Bilibili {bilibili} is an owner-provided milestone as of {data['bilibili']['provided_on']}; it is not a live follower counter. Stars sum only the {len(data['projects'])} featured repositories, including the attributed ClawTeam adaptation. -->
 '''
 
 

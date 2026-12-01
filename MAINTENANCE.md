@@ -14,16 +14,11 @@ It uses the repository's built-in token with contents write permission.
 All seven API reads must succeed before saved data changes. A failed read does
 not replace a star count with zero. Review the workflow run if it fails.
 
-YouTube's **77K+** is a manually verified lower bound, based on the channel's
-77.6K subscribers shown on 2026-10-30. It is not an automatically updated count.
-When raising this milestone, update `minimum_subscribers` and the verification
-date in `profile.json`, then render. No channel API key is stored.
-
-Bilibili's **108,350 followers** was supplied by the profile owner on 2026-10-30.
-The panel shows **108K+** to match YouTube's **77K+** notation. The exact count
-is manually maintained, stored as `bilibili.followers` in
-`profile.json`; the GitHub star refresh preserves it. Both metric-panel themes
-use content-hashed filenames so updated counts are visible without stale images.
+The owner supplied the current YouTube (**80K+**) and Bilibili (**111K+**)
+milestones on 2026-12-01. These values are manually maintained, not live
+counters. To update them, edit the counts and their dates in `profile.json`,
+then render. The GitHub star refresh preserves the social counts. Both
+metric-panel themes use content-hashed filenames to avoid stale images.
 
 Star totals cover only the seven named featured repositories. They are neither
 an all-account total nor a claim that all projects were authored from scratch.

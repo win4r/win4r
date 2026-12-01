@@ -20,9 +20,9 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark-1831a58a5c5f.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light-bbf89619f94f.svg">
-  <img src="./assets/metrics-light-bbf89619f94f.svg" alt="10,312 GitHub stars across 7 featured projects · 77K+ YouTube subscribers · 108K+ Bilibili followers" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark-1986ab6d83ce.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light-0cd19513249d.svg">
+  <img src="./assets/metrics-light-0cd19513249d.svg" alt="10,312 GitHub stars across 7 featured projects · 80K+ YouTube subscribers · 111K+ Bilibili followers" width="100%">
 </picture>
 
 <p align="center">
@@ -131,4 +131,4 @@ Hands-on AI tests, agent workflows and tutorials — with the projects and imple
   <sub>Find me on <a href="https://www.youtube.com/@AIsuperdomain">YouTube</a>, <a href="https://space.bilibili.com/3493277319825652">Bilibili</a>, <a href="https://x.com/AISuperDomain">X</a> or <a href="https://www.aivi.fyi/">the blog</a> · Away from the keyboard: archery.</sub>
 </p>
 
-<!-- GitHub stars refreshed 2026-11-30. YouTube 77K+ is a manually verified lower bound as of 2026-10-30; it is not a live subscriber counter. Bilibili 108,350 (displayed as 108K+) was provided by the owner on 2026-10-30; it is not a live follower counter. Stars sum only the 7 featured repositories, including the attributed ClawTeam adaptation. -->
+<!-- GitHub stars refreshed 2026-11-30. YouTube 80K+ is an owner-provided milestone as of 2026-12-01; it is not a live subscriber counter. Bilibili 111K+ is an owner-provided milestone as of 2026-12-01; it is not a live follower counter. Stars sum only the 7 featured repositories, including the attributed ClawTeam adaptation. -->

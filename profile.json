@@ -1,12 +1,12 @@
 {
   "youtube": {
-    "minimum_subscribers": 77000,
-    "verified_on": "2026-10-30",
+    "minimum_subscribers": 80000,
+    "verified_on": "2026-12-01",
     "url": "https://www.youtube.com/@AIsuperdomain"
   },
   "bilibili": {
-    "followers": 108350,
-    "provided_on": "2026-10-30",
+    "followers": 111000,
+    "provided_on": "2026-12-01",
     "url": "https://space.bilibili.com/3493277319825652"
   },
   "projects": [
