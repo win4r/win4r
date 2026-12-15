@@ -12,15 +12,15 @@
   "projects": [
     {
       "repo": "CortexReach/memory-lancedb-pro",
-      "stars": 4443
+      "stars": 4437
     },
     {
       "repo": "win4r/AISuperDomain",
-      "stars": 2001
+      "stars": 2005
     },
     {
       "repo": "win4r/ClawTeam-OpenClaw",
-      "stars": 1483
+      "stars": 1487
     },
     {
       "repo": "win4r/cc-notebook",
@@ -28,16 +28,16 @@
     },
     {
       "repo": "win4r/GraphRAG4OpenWebUI",
-      "stars": 605
+      "stars": 606
     },
     {
       "repo": "win4r/openclaw-a2a-gateway",
-      "stars": 547
+      "stars": 548
     },
     {
       "repo": "win4r/OpenClaw-Skill",
-      "stars": 313
+      "stars": 314
     }
   ],
-  "github_verified_on": "2026-12-07"
+  "github_verified_on": "2026-12-15"
 }
