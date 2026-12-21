@@ -50,14 +50,14 @@
 <sub>MULTI-MODEL WORKSPACE</sub>
 <h3><a href="https://github.com/win4r/AISuperDomain">AISuper&#8203;Domain</a></h3>
 <p>Ask once. Compare answers from multiple AI models in one desktop workspace.</p>
-<a href="https://github.com/win4r/AISuperDomain/stargazers"><img src="./assets/stars-aisuperdomain.svg" alt="2,005 GitHub stars" height="24"></a>
+<a href="https://github.com/win4r/AISuperDomain/stargazers"><img src="./assets/stars-aisuperdomain.svg" alt="2,004 GitHub stars" height="24"></a>
 
 </td>
 <td width="50%" valign="top">
 <sub>MULTI-AGENT COORDINATION</sub>
 <h3><a href="https://github.com/win4r/ClawTeam-OpenClaw">ClawTeam-&#8203;OpenClaw</a></h3>
 <p>Bring CLI coding agents together with OpenClaw as the default agent.</p>
-<a href="https://github.com/win4r/ClawTeam-OpenClaw/stargazers"><img src="./assets/stars-clawteam-openclaw.svg" alt="1,487 GitHub stars" height="24"></a>
+<a href="https://github.com/win4r/ClawTeam-OpenClaw/stargazers"><img src="./assets/stars-clawteam-openclaw.svg" alt="1,486 GitHub stars" height="24"></a>
 <p><sub>OpenClaw adaptation of <a href="https://github.com/HKUDS/ClawTeam">HKUDS/ClawTeam</a>.</sub></p>
 </td>
 </tr>
@@ -66,7 +66,7 @@
 <sub>CLAUDE CODE FIELD NOTES</sub>
 <h3><a href="https://github.com/win4r/cc-notebook">cc-&#8203;notebook</a></h3>
 <p>Explore notes on context, memory, model switching and multi-agent architecture.</p>
-<a href="https://github.com/win4r/cc-notebook/stargazers"><img src="./assets/stars-cc-notebook.svg" alt="918 GitHub stars" height="24"></a>
+<a href="https://github.com/win4r/cc-notebook/stargazers"><img src="./assets/stars-cc-notebook.svg" alt="919 GitHub stars" height="24"></a>
 
 </td>
 <td width="50%" valign="top">
@@ -131,4 +131,4 @@ Hands-on AI tests, agent workflows and tutorials — with the projects and imple
   <sub>Find me on <a href="https://www.youtube.com/@AIsuperdomain">YouTube</a>, <a href="https://space.bilibili.com/3493277319825652">Bilibili</a>, <a href="https://x.com/AISuperDomain">X</a> or <a href="https://www.aivi.fyi/">the blog</a> · Away from the keyboard: archery.</sub>
 </p>
 
-<!-- GitHub stars refreshed 2026-12-15. YouTube 80K+ is an owner-provided milestone as of 2026-12-01; it is not a live subscriber counter. Bilibili 111K+ is an owner-provided milestone as of 2026-12-01; it is not a live follower counter. Stars sum only the 7 featured repositories, including the attributed ClawTeam adaptation. -->
+<!-- GitHub stars refreshed 2026-12-21. YouTube 80K+ is an owner-provided milestone as of 2026-12-01; it is not a live subscriber counter. Bilibili 111K+ is an owner-provided milestone as of 2026-12-01; it is not a live follower counter. Stars sum only the 7 featured repositories, including the attributed ClawTeam adaptation. -->
