@@ -20,9 +20,9 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark-07bace488e8b.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light-2969a5ee610a.svg">
-  <img src="./assets/metrics-light-2969a5ee610a.svg" alt="10,315 GitHub stars across 7 featured projects · 80K+ YouTube subscribers · 111K+ Bilibili followers" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark-73fb1be96d81.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light-006005f6d942.svg">
+  <img src="./assets/metrics-light-006005f6d942.svg" alt="10,314 GitHub stars across 7 featured projects · 80K+ YouTube subscribers · 111K+ Bilibili followers" width="100%">
 </picture>
 
 <p align="center">
@@ -50,14 +50,14 @@
 <sub>MULTI-MODEL WORKSPACE</sub>
 <h3><a href="https://github.com/win4r/AISuperDomain">AISuper&#8203;Domain</a></h3>
 <p>Ask once. Compare answers from multiple AI models in one desktop workspace.</p>
-<a href="https://github.com/win4r/AISuperDomain/stargazers"><img src="./assets/stars-aisuperdomain.svg" alt="2,004 GitHub stars" height="24"></a>
+<a href="https://github.com/win4r/AISuperDomain/stargazers"><img src="./assets/stars-aisuperdomain.svg" alt="2,005 GitHub stars" height="24"></a>
 
 </td>
 <td width="50%" valign="top">
 <sub>MULTI-AGENT COORDINATION</sub>
 <h3><a href="https://github.com/win4r/ClawTeam-OpenClaw">ClawTeam-&#8203;OpenClaw</a></h3>
 <p>Bring CLI coding agents together with OpenClaw as the default agent.</p>
-<a href="https://github.com/win4r/ClawTeam-OpenClaw/stargazers"><img src="./assets/stars-clawteam-openclaw.svg" alt="1,486 GitHub stars" height="24"></a>
+<a href="https://github.com/win4r/ClawTeam-OpenClaw/stargazers"><img src="./assets/stars-clawteam-openclaw.svg" alt="1,488 GitHub stars" height="24"></a>
 <p><sub>OpenClaw adaptation of <a href="https://github.com/HKUDS/ClawTeam">HKUDS/ClawTeam</a>.</sub></p>
 </td>
 </tr>
@@ -66,14 +66,14 @@
 <sub>CLAUDE CODE FIELD NOTES</sub>
 <h3><a href="https://github.com/win4r/cc-notebook">cc-&#8203;notebook</a></h3>
 <p>Explore notes on context, memory, model switching and multi-agent architecture.</p>
-<a href="https://github.com/win4r/cc-notebook/stargazers"><img src="./assets/stars-cc-notebook.svg" alt="919 GitHub stars" height="24"></a>
+<a href="https://github.com/win4r/cc-notebook/stargazers"><img src="./assets/stars-cc-notebook.svg" alt="921 GitHub stars" height="24"></a>
 
 </td>
 <td width="50%" valign="top">
 <sub>KNOWLEDGE & RETRIEVAL</sub>
 <h3><a href="https://github.com/win4r/GraphRAG4OpenWebUI">GraphRAG4&#8203;OpenWebUI</a></h3>
 <p>Connect Microsoft GraphRAG to Open WebUI with local, global and web search.</p>
-<a href="https://github.com/win4r/GraphRAG4OpenWebUI/stargazers"><img src="./assets/stars-graphrag4openwebui.svg" alt="606 GitHub stars" height="24"></a>
+<a href="https://github.com/win4r/GraphRAG4OpenWebUI/stargazers"><img src="./assets/stars-graphrag4openwebui.svg" alt="605 GitHub stars" height="24"></a>
 
 </td>
 </tr>
@@ -82,7 +82,7 @@
 <sub>AGENT INTEROPERABILITY</sub>
 <h3><a href="https://github.com/win4r/openclaw-a2a-gateway">openclaw-&#8203;a2a-&#8203;gateway</a></h3>
 <p>Let OpenClaw agents discover and communicate with each other across servers.</p>
-<a href="https://github.com/win4r/openclaw-a2a-gateway/stargazers"><img src="./assets/stars-openclaw-a2a-gateway.svg" alt="548 GitHub stars" height="24"></a>
+<a href="https://github.com/win4r/openclaw-a2a-gateway/stargazers"><img src="./assets/stars-openclaw-a2a-gateway.svg" alt="547 GitHub stars" height="24"></a>
 
 </td>
 <td width="50%" valign="top">
@@ -131,4 +131,4 @@ Hands-on AI tests, agent workflows and tutorials — with the projects and imple
   <sub>Find me on <a href="https://www.youtube.com/@AIsuperdomain">YouTube</a>, <a href="https://space.bilibili.com/3493277319825652">Bilibili</a>, <a href="https://x.com/AISuperDomain">X</a> or <a href="https://www.aivi.fyi/">the blog</a> · Away from the keyboard: archery.</sub>
 </p>
 
-<!-- GitHub stars refreshed 2026-12-21. YouTube 80K+ is an owner-provided milestone as of 2026-12-01; it is not a live subscriber counter. Bilibili 111K+ is an owner-provided milestone as of 2026-12-01; it is not a live follower counter. Stars sum only the 7 featured repositories, including the attributed ClawTeam adaptation. -->
+<!-- GitHub stars refreshed 2026-12-28. YouTube 80K+ is an owner-provided milestone as of 2026-12-01; it is not a live subscriber counter. Bilibili 111K+ is an owner-provided milestone as of 2026-12-01; it is not a live follower counter. Stars sum only the 7 featured repositories, including the attributed ClawTeam adaptation. -->
